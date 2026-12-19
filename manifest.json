@@ -13,5 +13,5 @@
   "cuesparkVersion": ">=0.1.0",
   "updateManifestUrl": "https://raw.githubusercontent.com/cuespark/plugin-rankings/main/manifest.json",
   "downloadUrl": "https://github.com/cuespark/plugin-rankings/releases/download/v0.1.0-alpha.7/plugin-rankings.zip",
-  "sha256": "a4b42040812aa3d457f9b24520976ab8071ab7f0d3212a139cfd2327f72b0369"
+  "sha256": "70fbea28d613b969c759cbf01260c87de53bda27af45ae3b54ac75121a890f10"
 }
